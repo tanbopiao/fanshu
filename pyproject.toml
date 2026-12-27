@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fanshu"
+version = "0.1.0"
+description = "范数 — 向量度量工具：L1/L2/Linf/Lp 范数、余弦相似度、min-max 与 z-score 归一化，纯标准库实现。"
+requires-python = ">=3.8"
+
+[tool.setuptools.packages.find]
+where = ["src"]
